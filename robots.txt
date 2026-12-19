@@ -3,4 +3,4 @@ Allow: /
 Disallow: /kiitos/
 Disallow: /en/kiitos/
 
-Sitemap: https://roshtransport.fi/sitemap.xml
+Sitemap: https://roshtransportoy.fi/sitemap.xml
